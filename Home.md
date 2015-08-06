@@ -1,0 +1,9 @@
+Welcome!
+
+One day I got really frustrated and decided to code my own bridge between 3DS Max and After Effects. This was my first real coding project of any kind so it took quite a while to get up and running, but now that it is in a fully functional state (been using it in our studio for quite a while now) I figured I'd post it on-line and see if anyone else wants to pitch in or can at least benefit from it! I'm not a professional coder but I've been doing it for a few years for my VFX pipeline and I like to think I've got the hang of it. Though I said this was my first project I've been steadily cleaning it up/adding to it for about 2 years now (pretty much fixing things that break, or adding features as I need them between projects). It's not bullet proof but it does work every time if you use it right! I'll add more error catching and stuff like that one day.
+
+Right now I've only got the bridge working one way - that is from 3DS Max into After Effects. I have actually not seriously needed to go the other way yet, so I haven't put the dev time into it. If a project comes up where I need to export from AT to Max I'll create the code but until then I just don't have the time.
+
+The basic idea behind this project is this: You export an .xml file from 3DS Max which has camera, point and light data (lights not working yet...). This .xml can then be imported to AE and converted to AE null objects, lights and cameras. The idea is NOT that you export your whole scene or anything like that - it is for aligning specific elements to your 3D render such as attaching a lens flare to an object or something.
+
+- Spencer
