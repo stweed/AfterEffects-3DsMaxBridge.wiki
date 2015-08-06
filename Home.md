@@ -1,4 +1,4 @@
-Welcome!
+Welcome! This is my first github project so let me know if I am doing things wrong...
 
 One day I got really frustrated and decided to code my own bridge between 3DS Max and After Effects. This was my first real coding project of any kind so it took quite a while to get up and running, but now that it is in a fully functional state (been using it in our studio for quite a while now) I figured I'd post it on-line and see if anyone else wants to pitch in or can at least benefit from it! I'm not a professional coder but I've been doing it for a few years for my VFX pipeline and I like to think I've got the hang of it. Though I said this was my first project I've been steadily cleaning it up/adding to it for about 2 years now (pretty much fixing things that break, or adding features as I need them between projects). It's not bullet proof but it does work every time if you use it right! I'll add more error catching and stuff like that one day.
 
